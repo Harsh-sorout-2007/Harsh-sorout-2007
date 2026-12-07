@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Harsh — Backend Developer</title>
+  <desc id="desc">Dark navy banner with teal gradient accents and the text Backend Engineering, Go, APIs and Databases.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101820"/>
+      <stop offset="0.58" stop-color="#122a35"/>
+      <stop offset="1" stop-color="#075b68"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#21c7b7" stop-opacity="0"/>
+      <stop offset="1" stop-color="#21c7b7" stop-opacity=".38"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <circle cx="1050" cy="38" r="230" fill="url(#glow)"/>
+  <path d="M0 260 C240 220 420 315 680 260 S1020 220 1200 265 V320 H0Z" fill="#071218" opacity=".35"/>
+  <path d="M0 286 C280 250 460 330 760 280 S1050 255 1200 290" fill="none" stroke="#42d6c5" stroke-opacity=".28" stroke-width="2"/>
+  <text x="82" y="142" fill="#f3f7f8" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700">Harsh</text>
+  <text x="86" y="198" fill="#d6e5e8" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="600">BACKEND ENGINEERING</text>
+  <text x="86" y="242" fill="#9ebbc2" font-family="Arial, Helvetica, sans-serif" font-size="21">Go  ·  APIs  ·  Databases  ·  Systems</text>
+  <rect x="86" y="265" width="74" height="4" rx="2" fill="#42d6c5"/>
+</svg>
