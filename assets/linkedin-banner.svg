@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396" role="img" aria-labelledby="title desc">
+<title id="title">Harsh — Backend Engineer</title><desc id="desc">Dark panoramic mountain and circuit-board banner with a client to API to database to response flow.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b0e"/><stop offset=".62" stop-color="#151512"/><stop offset="1" stop-color="#302015"/></linearGradient>
+ <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffb347"/><stop offset="1" stop-color="#f07816"/></linearGradient>
+ <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#080b0e" stop-opacity="0"/><stop offset=".5" stop-color="#080b0e" stop-opacity=".2"/><stop offset="1" stop-color="#080b0e" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1584" height="396" fill="url(#bg)"/>
+<g fill="none" stroke="#8a4c1a" stroke-width="2" opacity=".35"><path d="M0 38H260L320 0M0 72H145L220 0M1584 35H1430L1375 0M1584 80H1490L1410 0M0 260H110L150 220H290M1584 260H1480L1435 220H1310"/></g>
+<g fill="#f18a23" opacity=".7"><path d="M0 0H205L0 205Z"/><path d="M1584 396H1430L1584 242Z"/></g>
+<circle cx="1370" cy="210" r="102" fill="url(#sun)" opacity=".95"/>
+<path d="M0 310L110 230L190 270L320 190L430 285L560 210L690 300L830 180L980 300L1110 225L1240 295L1370 210L1480 290L1584 235V396H0Z" fill="#151718"/>
+<path d="M0 345L150 278L260 320L420 255L550 350L720 270L870 350L1030 265L1180 340L1320 270L1450 330L1584 275V396H0Z" fill="#090d10"/>
+<path d="M0 355L150 288L260 330L420 265L550 360L720 280L870 360L1030 275L1180 350L1320 280L1450 340L1584 285" fill="none" stroke="#d87920" stroke-opacity=".5" stroke-width="2"/>
+<rect width="1584" height="396" fill="url(#fade)"/>
+<g transform="translate(115 78)">
+ <path d="M0 0V190" stroke="#f18a23" stroke-width="5"/>
+ <text x="48" y="88" fill="#f5f2ed" font-family="Arial,Helvetica,sans-serif" font-size="86" font-weight="700">Harsh</text>
+ <text x="52" y="140" fill="#f18a23" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="7">BACKEND ENGINEER</text>
+ <text x="52" y="184" fill="#d4d0ca" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="3">Build <tspan fill="#f18a23">•</tspan> Optimize <tspan fill="#f18a23">•</tspan> Scale</text>
+</g>
+<g transform="translate(835 106)" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+ <g fill="#101316" fill-opacity=".86" stroke="#e88a32" stroke-width="2">
+  <rect x="0" y="0" width="132" height="108" rx="14"/><rect x="190" y="0" width="132" height="108" rx="14"/><rect x="380" y="0" width="132" height="108" rx="14"/><rect x="570" y="0" width="132" height="108" rx="14"/>
+ </g>
+ <g stroke="#f4eee5" stroke-width="3" fill="none">
+  <rect x="43" y="23" width="46" height="28" rx="3"/><path d="M38 57H94M57 51L52 57M75 51L80 57"/>
+  <rect x="232" y="23" width="48" height="9" rx="3"/><rect x="232" y="38" width="48" height="9" rx="3"/><rect x="232" y="53" width="48" height="9" rx="3"/>
+  <ellipse cx="446" cy="27" rx="23" ry="8"/><path d="M423 27V55C423 65 469 65 469 55V27M423 41C423 51 469 51 469 41"/>
+  <circle cx="636" cy="43" r="22"/><path d="M625 43L634 52L650 33"/>
+ </g>
+ <g fill="#f4eee5" font-size="18" font-weight="600"><text x="66" y="88">CLIENT</text><text x="256" y="88">API</text><text x="446" y="88">DATABASE</text><text x="636" y="88">RESPONSE</text></g>
+ <g stroke="#f18a23" stroke-width="3" fill="none"><path d="M137 54H180M171 45L180 54L171 63M327 54H370M361 45L370 54L361 63M517 54H560M551 45L560 54L551 63"/></g>
+</g>
+<text x="1520" y="365" text-anchor="end" fill="#9b8b79" font-family="monospace" font-size="15" letter-spacing="3">SYSTEMS / IN PROGRESS</text>
+</svg>
