@@ -51,15 +51,10 @@ I'm currently learning **Go** and building backend projects to strengthen my und
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/Harsh-sorout-2007/School-Management">School Management</a></h3>
       <p>An ongoing Go backend project working with REST APIs, PostgreSQL, request validation, and middleware.</p>
       <sub>Go · PostgreSQL</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Harsh-sorout-2007/job-scheduler-go">Job Scheduler (Go)</a></h3>
-      <p>A Go repository I'm keeping public as part of my backend learning and project work.</p>
-      <sub>Go</sub>
     </td>
   </tr>
 </table>
