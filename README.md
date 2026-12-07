@@ -3,7 +3,7 @@
 <img src="./assets/backend-blueprint.svg" alt="Harsh — Backend systems" width="100%" />
 
 <p>
-  <a href="https://github.com/Harsh-sorout-2007">GitHub</a>
+  <a href="https://github.com/Harsh-sorout-2007"><img src="https://img.shields.io/badge/-181717?style=flat&logo=github&logoColor=white" alt="GitHub profile" /></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Harsh-sorout-2007?tab=repositories">Repositories</a>
 </p>
