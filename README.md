@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" alt="Harsh — Backend systems" width="100%" />
+<img src="./assets/backend-blueprint.svg" alt="Harsh — Backend systems" width="100%" />
 
 <p>
   <a href="https://github.com/Harsh-sorout-2007">GitHub</a>
