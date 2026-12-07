@@ -1,15 +1,12 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" alt="Harsh — Backend Engineering" width="100%" />
+<img src="./assets/profile-header.svg" alt="Harsh — Backend systems" width="100%" />
 
-<br/>
-
-<a href="https://github.com/Harsh-sorout-2007">
-  <img src="https://img.shields.io/badge/GitHub-Harsh--sorout--2007-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-</a>
-<a href="https://github.com/Harsh-sorout-2007?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-My%20Repositories-0b7285?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
-</a>
+<p>
+  <a href="https://github.com/Harsh-sorout-2007">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Harsh-sorout-2007?tab=repositories">Repositories</a>
+</p>
 
 </div>
 
@@ -17,63 +14,52 @@
 
 ## About
 
-I'm a Computer Science student interested in **backend engineering** and how software works behind the scenes.
+I'm a Computer Science student interested in **backend engineering** and understanding how applications work behind the scenes.
 
-I'm currently learning **Go** and building backend projects to strengthen my understanding of APIs, databases, authentication, and application architecture. I also practise data structures and algorithms alongside project work.
+Currently learning **Go** and building projects that involve APIs, databases, authentication, and real-time communication. Alongside project work, I practise data structures and algorithms.
 
-## Tech Stack
+## Technologies
 
-**Languages**
+| Area | Working with |
+|---|---|
+| Languages | Go · C++ · JavaScript |
+| Backend | Node.js · Express · REST APIs |
+| Databases | PostgreSQL · MongoDB |
+| Concepts | Authentication · JWT · Middleware |
+| Tools | Git · GitHub |
 
-<img src="https://skillicons.dev/icons?i=go,cpp,js&theme=dark" alt="Go, C++, JavaScript" />
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb&theme=dark" alt="Node.js, Express, PostgreSQL, MongoDB" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git and GitHub" />
-
-## Selected Projects
+## Selected Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Harsh-sorout-2007/Classio">Classio</a></h3>
       <p>A room-based group messaging application with message status, WebRTC audio/video calls, and screen sharing.</p>
-      <sub>Node.js · JavaScript · WebRTC</sub>
+      <p><sub>Node.js · JavaScript · WebRTC</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Harsh-sorout-2007/Circlo">Circlo</a></h3>
       <p>A Reddit-inspired social platform with posts, communities, contribution transactions, and pagination.</p>
-      <sub>MERN Stack</sub>
+      <p><sub>MERN Stack</sub></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/Harsh-sorout-2007/School-Management">School Management</a></h3>
-      <p>An ongoing Go backend project working with REST APIs, PostgreSQL, request validation, and middleware.</p>
-      <sub>Go · PostgreSQL</sub>
+      <p>An ongoing Go backend project involving REST APIs, PostgreSQL integration, request validation, and middleware.</p>
+      <p><sub>Go · PostgreSQL</sub></p>
     </td>
   </tr>
 </table>
 
-## Currently Learning
+## Current Focus
 
-- Go and backend development
-- Working with relational databases and REST APIs
-- Data structures and algorithms
-
-## GitHub Snapshot
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Harsh-sorout-2007&show_icons=true&hide_border=true&bg_color=0d1117&title_color=42d6c5&icon_color=42d6c5&text_color=c9d1d9" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-sorout-2007&layout=compact&hide_border=true&bg_color=0d1117&title_color=42d6c5&text_color=c9d1d9" alt="Most used languages" />
-</div>
+- Building depth in Go and backend development
+- Getting more comfortable with relational databases and API design
+- Improving problem-solving through data structures and algorithms
 
 ---
 
 <div align="center">
-  <sub>Learning by building, debugging, and improving one project at a time.</sub>
+  <sub>Learn by building. Understand by debugging.</sub>
 </div>
